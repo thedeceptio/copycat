@@ -1,0 +1,65 @@
+# Copycat privacy policy
+
+_Last updated: 30 November 2026_
+
+Copycat is a clipboard history app. What you copy can be private, so Copycat
+is built to keep it on your device.
+
+## What Copycat stores
+
+- **Your clipboard history.** Text you copy (or share to Copycat on Android) is
+  saved in a database on your device so you can search it and use it again.
+- **Your settings and pins.** These are also stored only on your device.
+
+You can delete any clip at any time. On Android you can also clear your whole
+history at once; pinned clips are kept until you unpin or delete them.
+Uninstalling Copycat on Android deletes its history. On a Mac, see
+[Uninstall](docs/install-macos.md#uninstall).
+
+## What Copycat sends
+
+**Nothing, to anyone.** Copycat has no accounts, no analytics, no crash
+reporting, no ads and no Copycat server. Your clipboard history never leaves
+your device.
+
+## Device sync (when it's available)
+
+Copycat is adding optional sync between your own devices on the same network.
+When it arrives:
+
+- It's off until you pair your devices yourself, on both devices.
+- Clips go directly between your paired devices over your local network,
+  encrypted. They don't pass through the internet or any server.
+- A device only receives clips copied after it was paired. Your earlier history
+  is never sent to it.
+- Copycat finds your other devices on the local network using standard device
+  discovery (Bonjour/mDNS). This tells devices on your network that Copycat is
+  running, but never shares what you copied.
+
+## Diagnostics
+
+Copycat can create a short diagnostics report to help fix sync problems. It
+lists recent pairing and sync results with shortened device IDs, and never
+includes anything you copied, device names, network addresses or passwords.
+You see the full report before it's shared, and it's only sent if you choose
+to send it, for example by email. Copycat never sends it automatically.
+
+## Permissions
+
+- **macOS: Device Control and Data Access (Accessibility).** Used only to
+  paste the clip you chose into the app you were using.
+- **macOS: Local Network.** Used only for device sync.
+- **Android: camera.** Used only to scan a pairing code when you add a
+  device, once sync is available.
+
+## Children
+
+Copycat doesn't collect personal information from anyone, including children.
+
+## Changes
+
+If this policy changes, the new version will be posted here with a new date.
+
+## Contact
+
+Questions? [Open an issue](https://github.com/thedeceptio/copycat/issues).
