@@ -54,7 +54,9 @@ scanning a code, and clips will travel only between your paired devices,
 encrypted, over your own network. Nothing goes through the internet or a
 server.
 
-Sync is still being tested and isn't part of the public downloads yet.
+Sync is still being tested. The Mac preview already has an experimental
+**Add Device…** menu, but the Android download doesn't include sync yet, so
+your phone can't join for now.
 
 ## Platforms
 
