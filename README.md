@@ -6,11 +6,13 @@
 
 <p align="center">
   <b>Everything you copy, one search away.</b><br>
-  A private clipboard history for your Mac and Android phone, with more platforms on the way.
+  A private clipboard history for your Mac, Ubuntu PC and Android phone, with more platforms on the way.
 </p>
 
 <p align="center">
   <a href="https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-macOS.zip"><b>Download for Mac</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Linux-amd64.deb"><b>Download for Ubuntu</b></a>
   &nbsp;·&nbsp;
   <a href="https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat"><b>Get it on Google Play</b></a>
   &nbsp;·&nbsp;
@@ -61,16 +63,17 @@ Sync is new and still a preview. Both devices must be on the same Wi-Fi. See
 | Platform | Status | Get it |
 | --- | --- | --- |
 | **macOS** 14 Sonoma or later, Apple silicon | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-macOS.zip) · [Install guide](docs/install-macos.md) |
+| **Ubuntu** 24.04 LTS, 64-bit PC | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Linux-amd64.deb) · [Install guide](docs/install-linux.md) |
 | **Android** 12 or later | Early preview | [Google Play](https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat) · [Install guide](docs/install-android.md) |
 | **Windows** | Coming soon | |
 | **iOS** | Coming soon | |
-| **Ubuntu Linux** | Coming soon | |
 
 Copycat for Android is on [Google Play](https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat).
 
 ## Install
 
 - [Install on macOS](docs/install-macos.md)
+- [Install on Ubuntu](docs/install-linux.md)
 - [Install on Android](docs/install-android.md)
 
 ## How it works on each platform
@@ -79,6 +82,12 @@ Copycat for Android is on [Google Play](https://play.google.com/store/apps/detai
 **⌥⌘V** to open your history, use the arrow keys or type to search, and press
 **Return** to paste. **→** switches to your Pinned clips. **Esc** closes
 without changing anything.
+
+**Ubuntu.** Copycat runs in the background and saves text as you copy it.
+Press **Super+V** to open your history, type or use the arrow keys to pick a
+clip, and press **Enter** to paste it into the app you were using, terminals
+included. **→** switches to your Pinned clips. **Esc** closes without changing
+anything.
 
 **Android.** Android only lets an app read the clipboard while it's open, so
 Copycat saves what's on your clipboard each time you open it. You can also send
