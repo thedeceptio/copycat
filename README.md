@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-macOS.zip"><b>Download for Mac</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Android.apk"><b>Download for Android</b></a>
+  <a href="https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat"><b>Get it on Google Play</b></a>
   &nbsp;·&nbsp;
   <a href="#install">Install guides</a>
 </p>
@@ -61,13 +61,12 @@ Sync is new and still a preview. Both devices must be on the same Wi-Fi. See
 | Platform | Status | Get it |
 | --- | --- | --- |
 | **macOS** 14 Sonoma or later, Apple silicon | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-macOS.zip) · [Install guide](docs/install-macos.md) |
-| **Android** 12 or later | Early preview | [Download APK](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Android.apk) · [Install guide](docs/install-android.md) |
+| **Android** 12 or later | Early preview | [Google Play](https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat) · [Install guide](docs/install-android.md) |
 | **Windows** | Coming soon | |
 | **iOS** | Coming soon | |
 | **Ubuntu Linux** | Coming soon | |
 
-Copycat for Android is coming to Google Play. Until then you can install the
-APK from this page.
+Copycat for Android is on [Google Play](https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat).
 
 ## Install
 
