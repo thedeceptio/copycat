@@ -1,6 +1,6 @@
 # Copycat privacy policy
 
-_Last updated: 30 November 2026_
+_Last updated: 5 December 2026_
 
 Copycat is a clipboard history app. What you copy can be private, so Copycat
 is built to keep it on your device.
@@ -18,14 +18,14 @@ Uninstalling Copycat on Android deletes its history. On a Mac, see
 
 ## What Copycat sends
 
-**Nothing, to anyone.** Copycat has no accounts, no analytics, no crash
-reporting, no ads and no Copycat server. Your clipboard history never leaves
-your device.
+**Nothing to us, or to anyone else.** Copycat has no accounts, no analytics,
+no crash reporting, no ads and no Copycat server. Your clipboard history leaves
+your device only if you turn on sync, and then only to your own paired devices
+(see below).
 
-## Device sync (when it's available)
+## Device sync (optional)
 
-Copycat is adding optional sync between your own devices on the same network.
-When it arrives:
+Copycat can sync between your own devices on the same network:
 
 - It's off until you pair your devices yourself, on both devices.
 - Clips go directly between your paired devices over your local network,
@@ -49,8 +49,10 @@ to send it, for example by email. Copycat never sends it automatically.
 - **macOS: Device Control and Data Access (Accessibility).** Used only to
   paste the clip you chose into the app you were using.
 - **macOS: Local Network.** Used only for device sync.
-- **Android: camera.** Used only to scan a pairing code when you add a
-  device, once sync is available.
+- **Android: camera.** Used only while you scan a pairing code. Nothing it
+  sees is saved or sent.
+- **Android: network.** Used only for direct connections to your paired
+  devices on your local network.
 
 ## Children
 

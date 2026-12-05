@@ -45,6 +45,35 @@ a little differently from the desktop app:
 - **Tap a clip** to copy it, then paste it in any app as usual.
 - **Long-press a clip** to pin, unpin or delete it.
 
+## Sync with your Mac
+
+You need Copycat on your Mac (see the [Mac install guide](install-macos.md)),
+with both devices on the **same Wi-Fi network**.
+
+1. On the Mac, open Copycat's menu-bar menu and choose **Add Device… → Add a
+   Mobile Device**. A QR code appears.
+2. On the phone, open Copycat and tap the device-group button at the top of
+   the history (it opens **Join a device group**), then scan the code. Allow
+   the camera when Android asks.
+3. Check that the phone shows your Mac's name, then tap **Join**.
+4. On the Mac, when your phone's name appears, click **Add This Device**.
+
+New clips now sync both ways while both devices are on the same Wi-Fi. Open
+Copycat on the phone to send what you copied there; clips from the Mac appear
+in its history. Nothing copied before pairing is sent.
+
+To stop syncing, tap the same button to open **Device group** on the phone and
+tap **Leave group**.
+
+**If pairing says it can't reach your computer,** your Wi-Fi may be keeping
+phones and computers apart. Try, in this order:
+
+- connect both devices to exactly the same network name;
+- on the phone, open the Wi-Fi network's settings and set **Privacy** (or
+  "MAC address type") to **Use device MAC**;
+- turn off any VPN on the phone;
+- for a quick test, turn on the phone's hotspot and connect the Mac to it.
+
 ## Update
 
 Download and install the newest APK the same way. Android installs it over the

@@ -46,17 +46,15 @@ straight into the app you were using. No copying it again, no second paste.
 - **Native on every platform.** Each app is built for its own system rather
   than being one app squeezed onto every screen.
 
-## Coming next: sync between your own devices
+## Sync between your own devices (preview)
 
-Copycat is building direct sync between your own devices on the same Wi-Fi:
-copy on your Mac, find it on your phone. You'll pair each device once, by
-scanning a code, and clips will travel only between your paired devices,
-encrypted, over your own network. Nothing goes through the internet or a
-server.
+Copy on your Mac, find it on your phone, and the other way round. Pair your
+phone once by scanning a code the Mac shows, and new clips travel directly
+between your devices over your own Wi-Fi, encrypted. Nothing goes through the
+internet or a server, and nothing you copied before pairing is ever sent.
 
-Sync is still being tested. The Mac preview already has an experimental
-**Add Device…** menu, but the Android download doesn't include sync yet, so
-your phone can't join for now.
+Sync is new and still a preview. Both devices must be on the same Wi-Fi. See
+[Sync your phone with your Mac](docs/install-android.md#sync-with-your-mac).
 
 ## Platforms
 
