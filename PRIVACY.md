@@ -64,4 +64,6 @@ If this policy changes, the new version will be posted here with a new date.
 
 ## Contact
 
-Questions? [Open an issue](https://github.com/thedeceptio/copycat/issues).
+For privacy questions or requests, email
+[thedeceptio@gmail.com](mailto:thedeceptio@gmail.com). For bugs and other
+questions, you can also [open an issue](https://github.com/thedeceptio/copycat/issues).
