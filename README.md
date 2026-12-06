@@ -63,7 +63,7 @@ Sync is new and still a preview. Both devices must be on the same Wi-Fi. See
 | Platform | Status | Get it |
 | --- | --- | --- |
 | **macOS** 14 Sonoma or later, Apple silicon | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-macOS.zip) · [Install guide](docs/install-macos.md) |
-| **Ubuntu** 24.04 LTS, 64-bit PC | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Linux-amd64.deb) · [Install guide](docs/install-linux.md) |
+| **Ubuntu** 24.04 or 26.04 LTS, 64-bit PC | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Linux-amd64.deb) · [Install guide](docs/install-linux.md) |
 | **Android** 12 or later | Early preview | [Google Play](https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat) · [Install guide](docs/install-android.md) |
 | **Windows** | Coming soon | |
 | **iOS** | Coming soon | |

@@ -1,11 +1,10 @@
 # Install Copycat on Ubuntu
 
-**You need:** Ubuntu 24.04 LTS on a 64-bit Intel or AMD PC (amd64), with the
-standard Ubuntu desktop (GNOME). Copycat works in both of Ubuntu's sessions:
-**Ubuntu** (Wayland, the default) and **Ubuntu on Xorg**.
+**You need:** Ubuntu 24.04 LTS or 26.04 LTS on a 64-bit Intel or AMD PC
+(amd64), with the standard Ubuntu desktop (GNOME). Copycat works in the default
+**Ubuntu** (Wayland) session, and on 24.04 also in **Ubuntu on Xorg**.
 
-> Copycat for Ubuntu is an early preview. Ubuntu 22.04 isn't supported, and
-> newer Ubuntu releases haven't been tested yet.
+> Copycat for Ubuntu is an early preview. Ubuntu 22.04 isn't supported.
 
 ## 1. Download
 
