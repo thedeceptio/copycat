@@ -1,6 +1,6 @@
 # Copycat privacy policy
 
-_Last updated: 6 December 2026_
+_Last updated: 9 December 2026_
 
 Copycat is a clipboard history app. What you copy can be private, so Copycat
 is built to keep it on your device.
@@ -14,8 +14,12 @@ is built to keep it on your device.
 You can delete any clip at any time. On Android you can also clear your whole
 history at once; pinned clips are kept until you unpin or delete them.
 Uninstalling Copycat on Android deletes its history. On a Mac, see
-[Uninstall](docs/install-macos.md#uninstall); on Ubuntu, see
+[Uninstall](docs/install-macos.md#uninstall); on Windows, see
+[Uninstall](docs/install-windows.md#uninstall); on Ubuntu, see
 [Uninstall](docs/install-linux.md#uninstall).
+
+On Windows, Copycat doesn't save copies that the copying app marks as private,
+as password managers do.
 
 ## What Copycat sends
 
@@ -50,6 +54,10 @@ to send it, for example by email. Copycat never sends it automatically.
 - **macOS: Device Control and Data Access (Accessibility).** Used only to
   paste the clip you chose into the app you were using.
 - **macOS: Local Network.** Used only for device sync.
+- **Windows: no special permissions.** Copycat reads the clipboard when it
+  changes, and to paste the clip you chose it sends **Ctrl+V** to the app you
+  were using. It keeps a small log of what it did (never what you copied) in
+  its own folder on your PC.
 - **Ubuntu: Copycat's GNOME extension.** In GNOME's Wayland session, a small
   extension that Copycat installs reads each new text copy and hands it to
   Copycat on your computer, brings Copycat's window to the front, and pastes

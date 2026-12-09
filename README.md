@@ -6,11 +6,13 @@
 
 <p align="center">
   <b>Everything you copy, one search away.</b><br>
-  A private clipboard history for your Mac, Ubuntu PC and Android phone, with more platforms on the way.
+  A private clipboard history for your Mac, Windows PC, Ubuntu PC and Android phone, with more platforms on the way.
 </p>
 
 <p align="center">
   <a href="https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-macOS.zip"><b>Download for Mac</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Windows-x64.zip"><b>Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Linux-amd64.deb"><b>Download for Ubuntu</b></a>
   &nbsp;·&nbsp;
@@ -65,7 +67,7 @@ Sync is new and still a preview. Both devices must be on the same Wi-Fi. See
 | **macOS** 14 Sonoma or later, Apple silicon | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-macOS.zip) · [Install guide](docs/install-macos.md) |
 | **Ubuntu** 24.04 or 26.04 LTS, 64-bit PC | Early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Linux-amd64.deb) · [Install guide](docs/install-linux.md) |
 | **Android** 12 or later | Early preview | [Google Play](https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat) · [Install guide](docs/install-android.md) |
-| **Windows** | Coming soon | |
+| **Windows** 11, or 10 version 1809 or later, 64-bit PC | Very early preview | [Download](https://github.com/thedeceptio/copycat/releases/latest/download/Copycat-Windows-x64.zip) · [Install guide](docs/install-windows.md) |
 | **iOS** | Coming soon | |
 
 Copycat for Android is on [Google Play](https://play.google.com/store/apps/details?id=dev.thedeceptio.copycat).
@@ -73,6 +75,7 @@ Copycat for Android is on [Google Play](https://play.google.com/store/apps/detai
 ## Install
 
 - [Install on macOS](docs/install-macos.md)
+- [Install on Windows](docs/install-windows.md)
 - [Install on Ubuntu](docs/install-linux.md)
 - [Install on Android](docs/install-android.md)
 
@@ -82,6 +85,13 @@ Copycat for Android is on [Google Play](https://play.google.com/store/apps/detai
 **⌥⌘V** to open your history, use the arrow keys or type to search, and press
 **Return** to paste. **→** switches to your Pinned clips. **Esc** closes
 without changing anything.
+
+**Windows.** Copycat sits in the notification area and saves text as you copy
+it. Press **Win+Alt+V** to open your history (Windows keeps Win+V for its own
+clipboard history), type or use the arrow keys to pick a clip, and press
+**Enter** to paste it into the app you were using. **→** switches to your
+Pinned clips. **Esc** closes without changing anything. Windows support is a
+very early preview: sync isn't available there yet.
 
 **Ubuntu.** Copycat runs in the background and saves text as you copy it.
 Press **Super+V** to open your history, type or use the arrow keys to pick a
@@ -100,9 +110,10 @@ Copycat keeps your clipboard history on your device and never sends it anywhere.
 There are no accounts, no analytics and no ads. Read the full
 [privacy policy](PRIVACY.md).
 
-Copycat currently saves plain text only. It doesn't filter out passwords yet,
-so if you copy passwords from a password manager, they will appear in your
-history. You can delete any clip at any time, and on Android you can clear your
+Copycat currently saves plain text only. On Windows it skips copies that
+password managers mark as private; elsewhere it doesn't filter out passwords
+yet, so if you copy passwords from a password manager, they will appear in
+your history. You can delete any clip at any time, and on Android you can clear your
 whole history.
 
 ## Feedback and bugs
