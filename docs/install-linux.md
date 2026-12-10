@@ -42,12 +42,24 @@ Until then, Copycat's history tells you it isn't recording yet.
 - Press **Enter** to paste it into the app you were using. In terminals Copycat
   pastes with **Ctrl+Shift+V** for you.
 - Press **→** to see your **Pinned** clips and **←** to go back to **Recent**.
-- **Ctrl+P** pins or unpins a clip, **Ctrl+D** deletes it.
+- **Ctrl+P** pins or unpins a clip, **Ctrl+D** deletes it. Each clip also has
+  pin and delete buttons.
+- **Ctrl+Shift+Delete**, or the clear button at the top, clears your history.
+  It asks first and keeps your pinned clips.
 - Press **Esc**, or click anywhere else, to close it.
 
-Copycat's icon in the top bar has **Settings…**, where you can turn off
-**Start at login**, and **Quit Copycat**. Ubuntu shows the icon by default; on
-other GNOME desktops it needs the AppIndicator extension.
+A very large copy keeps only its first 64 KB. The clip says so, for example
+**Trimmed: 64 KB of 3.1 MB**, and pasting it pastes those first 64 KB.
+
+Copycat's icon in the top bar has:
+
+- **Add Device…** and **Devices…**, for device sync, which isn't ready for
+  general use yet;
+- **Settings…**, where you can turn off **Start at login**;
+- **Quit Copycat**.
+
+Ubuntu shows the icon by default; on other GNOME desktops it needs the
+AppIndicator extension.
 
 ## Update
 

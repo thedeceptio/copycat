@@ -1,6 +1,6 @@
 # Copycat privacy policy
 
-_Last updated: 9 December 2026_
+_Last updated: 10 December 2026_
 
 Copycat is a clipboard history app. What you copy can be private, so Copycat
 is built to keep it on your device.
@@ -11,8 +11,9 @@ is built to keep it on your device.
   saved in a database on your device so you can search it and use it again.
 - **Your settings and pins.** These are also stored only on your device.
 
-You can delete any clip at any time. On Android you can also clear your whole
-history at once; pinned clips are kept until you unpin or delete them.
+You can delete any clip at any time. On Windows, Ubuntu and Android you can
+also clear your whole history at once; pinned clips are kept until you unpin or
+delete them.
 Uninstalling Copycat on Android deletes its history. On a Mac, see
 [Uninstall](docs/install-macos.md#uninstall); on Windows, see
 [Uninstall](docs/install-windows.md#uninstall); on Ubuntu, see
@@ -63,6 +64,9 @@ to send it, for example by email. Copycat never sends it automatically.
   Copycat on your computer, brings Copycat's window to the front, and pastes
   the clip you chose. It hands copies only to Copycat on your computer, which
   treats them like any other copy.
+- **Ubuntu: keyring and local network.** Used only for device sync, after you
+  pair a device. Copycat keeps its sync key in your login keyring and connects
+  only to your paired devices on your local network.
 - **Android: camera.** Used only while you scan a pairing code. Nothing it
   sees is saved or sent.
 - **Android: network.** Used only for direct connections to your paired

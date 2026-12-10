@@ -43,7 +43,11 @@ bottom right of the taskbar. If you don't see it, click the **^** arrow there.
   clips). You can also right-click a clip to pin or delete it.
 - Press **Esc**, or click anywhere else, to close it.
 
-Copies that password managers mark as private are not saved.
+Copies that password managers mark as private are not saved. A very large
+copy keeps only its first 64 KB, and the clip says so, for example
+**Trimmed: 64 KB of 3.1 MB**.
+
+Copycat for Windows can't sync with your other devices yet.
 
 Copycat doesn't start by itself when you sign in yet. Open **Copycat.exe**
 again after restarting your PC.
