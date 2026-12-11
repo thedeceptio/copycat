@@ -53,9 +53,10 @@ A very large copy keeps only its first 64 KB. The clip says so, for example
 
 Copycat's icon in the top bar has:
 
-- **Add Device…** and **Devices…**, for device sync, which isn't ready for
-  general use yet;
-- **Settings…**, where you can turn off **Start at login**;
+- **Open Clipboard Tray**, the same as Super+V;
+- **Settings…**, where you can turn off **Start at login** and see which
+  version you have. It also has **Add Device…** and **Devices…**, for device
+  sync, which isn't ready for general use yet;
 - **Quit Copycat**.
 
 Ubuntu shows the icon by default; on other GNOME desktops it needs the
