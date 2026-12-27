@@ -55,6 +55,13 @@ paste it yourself with **⌘V**.
 - Press **→** to see your **Pinned** clips and **←** to go back to **Recent**.
 - Press **Esc**, or click anywhere else, to close it.
 
+Copycat's menu-bar icon has:
+
+- **Open Clipboard Tray**, the same as **⌥⌘V**;
+- **Settings…**, where you'll find the version you're running, and device sync,
+  which isn't ready for general use yet;
+- **Quit Copycat**.
+
 ## Update
 
 Download the newest zip, quit Copycat from its menu-bar menu, and replace the
