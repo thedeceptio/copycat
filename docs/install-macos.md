@@ -58,8 +58,9 @@ paste it yourself with **⌘V**.
 Copycat's menu-bar icon has:
 
 - **Open Clipboard Tray**, the same as **⌥⌘V**;
-- **Settings…**, where you'll find the version you're running, and device sync,
-  which isn't ready for general use yet;
+- **Settings…**, where you'll find the version you're running, and device sync.
+  You can [pair an Android phone](../README.md#sync-your-android-phone-and-your-mac-early-preview)
+  as an early preview; sync with other devices isn't ready for general use yet;
 - **Quit Copycat**.
 
 ## Update

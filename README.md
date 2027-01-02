@@ -51,12 +51,32 @@ the app you were using. No copying it again, no second paste.
 - **Native on every platform.** Each app is built for its own system rather
   than being one app squeezed onto every screen.
 
-## Sync between your own devices (coming soon)
+## Sync your Android phone and your Mac (early preview)
 
-Copy on one computer, find it on another. Sync will send new clips directly
-between your own devices over your own network, encrypted. Nothing will go
-through the internet or a server, and nothing you copied before pairing will
-ever be sent. It isn't ready for general use yet.
+Copy on your Mac, find it on your phone, and the other way round. New clips go
+directly between your own devices over your own network, encrypted. Nothing goes
+through the internet or a server, and nothing you copied before pairing is ever
+sent. Sync is off until you pair your devices.
+
+To pair them, connect both to the same network, then:
+
+1. On your Mac, click Copycat's menu-bar icon and choose **Settings… → Add
+   Device… → Add a Mobile Device**. A code appears.
+2. On your phone, open Copycat, tap the pairing button at the top, scan the
+   code and tap **Join**.
+3. Approve the phone on your Mac.
+
+Good to know:
+
+- Your phone syncs while Copycat is open on it. Open it to catch up.
+- Text you send to Copycat with Android's **Share** stays on the phone.
+- Guest and some office Wi-Fi networks stop devices from reaching each other.
+  Sync can't work on those.
+- Some Android phones don't have the secure key storage sync needs. Copycat
+  still works on them, without sync.
+
+Sync between computers, and with an Ubuntu PC, a Windows PC or an iPhone, isn't
+ready for general use yet.
 
 ## Platforms
 
@@ -103,9 +123,9 @@ Copycat can't save copies made while it's closed.
 
 ## Privacy
 
-Copycat keeps your clipboard history on your device and never sends it anywhere.
-There are no accounts, no analytics and no ads. Read the full
-[privacy policy](PRIVACY.md).
+Copycat keeps your clipboard history on your device. It leaves only if you turn
+on sync, and then only to your own paired devices. There are no accounts, no
+analytics and no ads. Read the full [privacy policy](PRIVACY.md).
 
 Copycat currently saves plain text only. On Windows and Ubuntu, a very large
 copy keeps only its first 64 KB, and the clip is marked **Trimmed**. On Windows
